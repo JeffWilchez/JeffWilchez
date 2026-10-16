@@ -1,91 +1,101 @@
 <div align="center">
 
-<!-- Encabezado con texto animado, ancho ajustado al contenedor -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=6C63FF&center=true&vCenter=true&width=900&height=70&lines=Hola%2C+soy+Jeff+Wilchez+%F0%9F%91%8B;Desarrollador+%7C+Creador+Digital;Bienvenido%2Fa+a+mi+perfil" alt="Typing SVG" width="100%"/>
+<a href="https://codespaceease.dev">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=6C63FF&center=true&vCenter=true&width=700&height=60&lines=Hola%2C+soy+Jeff+Wilchez+%F0%9F%91%8B;Desarrollador+Full+Stack;Fundador+de+CodeSpaceEase" alt="Jeff Wilchez - Desarrollador Full Stack" />
 </a>
 
-![Chrome Dino](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/4ff07986208593.5d9a654e92f36.gif)
+**Ingeniero de Sistemas · Desarrollador Full Stack · Fundador de [CodeSpaceEase](https://codespaceease.dev)**
+
+Construyo aplicaciones web y móviles, automatizaciones e integraciones<br/>
+que resuelven problemas reales de negocio en Colombia y Latinoamérica.
+
+<p>
+  <a href="https://codespaceease.dev"><img src="https://img.shields.io/badge/Web-codespaceease.dev-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitio web" /></a>
+  <a href="https://www.linkedin.com/in/jefferson-wilchez-21a173217"><img src="https://img.shields.io/badge/LinkedIn-Jefferson_Wilchez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:codespaceease@gmail.com"><img src="https://img.shields.io/badge/Email-codespaceease@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 </div>
 
-<br/>
+---
 
-<!-- ======================= LAYOUT DE DOS COLUMNAS ======================= -->
-<table width="100%">
-<tr>
+## 🧭 Sobre mí
 
-<!-- ---------- COLUMNA IZQUIERDA ---------- -->
-<td width="40%" valign="top">
+Soy Ingeniero de Sistemas y desarrollador Full Stack. Mi enfoque es construir software **funcional, mantenible y fácil de usar**, desde la arquitectura hasta el despliegue.
 
-### 🧭 Sobre mí
-- 🌱 Aprendiendo **Python** **IA**
-<br/>
-{ Ingeniero de Sistemas y desarrollador Full-Stack, mi pasión es construir aplicaciones funcionales y faciles de usar }
-<br/>
+Lidero **[CodeSpaceEase](https://codespaceease.dev)**, una agencia de software donde diseñamos soluciones a la medida, automatizamos procesos y conectamos las herramientas que las empresas ya usan.
 
-### 🛠️ Stack Tecnológico
+- 🏗️ Desarrollo web y apps con **React, Next.js, NestJS y React Native**
+- 🔗 Integraciones con **HubSpot, Microsoft Graph, Q10 y Moodle**
+- ⚙️ Automatización de flujos con **n8n**, pipelines **CI/CD con GitHub Actions** y contenedores con **Docker**
+- 🌱 Aprendiendo **Python** y **orquestación de agentes de IA con Ollama**
 
-<p align="center">
- <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=azure,css,docker,git,html,js,mysql,nestjs,nextjs,nodejs,php,postgres,postman,py,react,svelte,ts" />
- </a>
-</p>
+---
 
-<br/>
+## 💼 Qué hacemos en CodeSpaceEase
 
-### 💼 Mis Servicios
-
-| Servicio | Descripción |
+| Servicio | Qué incluye |
 |---|---|
-| 🎨 **Diseño Web** |Construimos aplicaciones rápidas, <br/> optimizadas para SEO y <br/> diseñadas para convertir, <br/> con las tecnologías más modernas del mercado. |
-| :wrench: **Automatizaciones** | Diseñamos flujos de automatización <br/> que conectan tus herramientas, <br/> eliminan errores humanos y liberan a tu equipo <br/> para enfocarse en lo que genera ingresos. |
-| 💻 **Desarrollo Full Stack** | Creamos software que se moldea a tu operación. <br/> Desde ERPs hasta plataformas completas, <br/> diseñadas para escalar contigo. |
-| 📱 **Apps Web/Móvil** | Creamos apps móviles multiplataforma <br/> con experiencia nativa, <br/> notificaciones push y rendimiento de primera clase <br/> sin duplicar tu presupuesto. |
+| 🎨 **Desarrollo Web** | Aplicaciones rápidas con React / Next.js, optimizadas para SEO y Core Web Vitals, e-commerce, paneles administrativos, APIs REST y GraphQL, PWA |
+| 📱 **Desarrollo Móvil** | Apps multiplataforma (iOS y Android) con React Native, notificaciones push y publicación en tiendas |
+| 🤖 **Automatizaciones** | Flujos con n8n, webhooks en tiempo real, bots de alertas e integración con +400 servicios y APIs |
+| 💻 **Software a la Medida** | ERP / CRM personalizados, microservicios, integración con sistemas legacy y arquitecturas escalables |
 
-<a href="https://codespaceease.dev">
-  <img src="https://img.shields.io/badge/🌐_Visita_mi_Web-6C63FF?style=for-the-badge&logoColor=white" />
-</a>
+👉 Conoce todos los servicios en **[codespaceease.dev/servicios](https://codespaceease.dev/servicios)**
 
-</td>
+---
 
-<!-- ---------- COLUMNA DERECHA ---------- -->
-<td width="60%" valign="top">
+## 🛠️ Stack tecnológico
 
-### 📊 Estadísticas de GitHub
+**Frontend**
 
-<img src="https://streak-stats.demolab.com/?user=JeffWilchez&theme=tokyonight&hide_border=true" width="100%"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,svelte,ts,js,html,css" alt="Frontend" />
 
-### 📈 Actividad de contribuciones
+**Backend**
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JeffWilchez&theme=tokyo-night&hide_border=true" width="100%"/>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,py" alt="Backend" />
 
-<br/>
-🌐 Conecta conmigo
+**Bases de datos**
 
-<p>
-<a href="www.linkedin.com/in/jefferson-wilchez-21a173217"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:devjeffw@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://discord.com/users/jeff_99"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-</p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Bases de datos" />
 
-</td>
-</tr>
-</table>
+**DevOps, nube y herramientas**
 
-<br/>
+<img src="https://skillicons.dev/icons?i=githubactions,docker,azure,git,postman" alt="DevOps y herramientas" />
 
-<!-- ======================= GRÁFICA DE ACTIVIDAD (ancho completo) ======================= -->
+**Integraciones y automatización**
+
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+<img src="https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white" alt="HubSpot" />
+<img src="https://img.shields.io/badge/Microsoft_Graph-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Graph" />
+<img src="https://img.shields.io/badge/Moodle-F98012?style=flat-square&logo=moodle&logoColor=white" alt="Moodle" />
+<img src="https://img.shields.io/badge/Q10-1E88E5?style=flat-square" alt="Q10" />
+
+**Aprendiendo ahora**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/Agentes_de_IA-6C63FF?style=flat-square" alt="Agentes de IA" />
+
+---
+
+## 📊 GitHub
+
 <div align="center">
 
+<img src="https://streak-stats.demolab.com/?user=JeffWilchez&theme=tokyonight&hide_border=true" alt="Racha de GitHub" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeffWilchez&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" width="48%" />
 
-<br/><br/>
+</div>
 
-<!-- Contador de visitas -->
-<img src="https://komarev.com/ghpvc/?username=JeffWilchez&style=for-the-badge&color=6C63FF" alt="profile views"/>
+---
 
-<br/><br/>
+## 🤝 Trabajemos juntos
 
-⭐ **Si te gusta mi trabajo, considera darle una estrella a mis repositorios**
+¿Tienes un proyecto, una idea o un proceso que quieres automatizar? Escríbeme o solicita una propuesta sin compromiso:
+
+<div align="center">
+
+<a href="https://codespaceease.dev/contacto"><img src="https://img.shields.io/badge/Solicitar_propuesta_gratuita-6C63FF?style=for-the-badge" alt="Solicitar propuesta" /></a>
 
 </div>
