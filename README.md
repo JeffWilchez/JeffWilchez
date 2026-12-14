@@ -12,7 +12,7 @@ que resuelven problemas reales de negocio en Colombia y Latinoamérica.
 <p>
   <a href="https://codespaceease.dev"><img src="https://img.shields.io/badge/Web-codespaceease.dev-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitio web" /></a>
   <a href="https://www.linkedin.com/in/jefferson-wilchez-21a173217"><img src="https://img.shields.io/badge/LinkedIn-Jefferson_Wilchez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:codespaceease@gmail.com"><img src="https://img.shields.io/badge/Email-codespaceease@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:contacto@codespaceease.dev"><img src="https://img.shields.io/badge/Email-contacto@codespaceease.dev-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
